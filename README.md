@@ -1,4 +1,4 @@
-```md
+
 ## 👋 Silent Dev Studio
 
 Calm, focused frontend projects.
