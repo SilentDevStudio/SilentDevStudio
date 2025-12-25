@@ -28,4 +28,4 @@ Silent coding videos and real-world frontend projects:
 ### ☕ Support the Project
 
 If you enjoy the content and want to support more projects:  
-👉 https://buymeacoffee.com/silentdevstudio
+👉 https://buymeacoffee.com/silentdev
